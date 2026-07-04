@@ -1,0 +1,7 @@
+{
+  "name": "Multiply by 2",
+  "description": "An intense, high-speed mathematical brain trainer. Multiply from 1 to infinity within 5 seconds, unlock advanced levels, and dominate the local leaderboards is ideal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
